@@ -6,7 +6,7 @@
 
 ## References
 
-* [API](http://doc.opalang.org/api)
+* [[API]]
 * [[Reference Card]]
 * [[Frequently Asked Questions]]
 * [[Troubleshooting]]
