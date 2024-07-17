@@ -1,7 +1,7 @@
 # 각 기능별 API 구분
 
-## [Auth](https://documenter.getpostman.com/view/30880642/2sA3kPpjWY)
-### 로그인 및 회원가입 관련
+## [Auth](https://documenter.getpostman.com/view/30880642/2sA3kPpjWY) 로그인 및 회원가입 관련
+
 
 ## [User](https://documenter.getpostman.com/view/30880642/2sA3kRKPuZ)
 ## [Assesment](https://documenter.getpostman.com/view/30880642/2sA3kRK4MK)
