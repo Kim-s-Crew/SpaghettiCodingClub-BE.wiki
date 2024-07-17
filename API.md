@@ -6,9 +6,6 @@
 ## [User](https://documenter.getpostman.com/view/30880642/2sA3kRKPuZ)
 > 사용자 조회 및 정보 변경 관련된 API
 
-## [Assesment](https://documenter.getpostman.com/view/30880642/2sA3kRK4MK)
-> 관리자전용 : 수강생 평가 관련된 API
-
 ## [Schedule](https://documenter.getpostman.com/view/30880642/2sA3kRKPqA)
 > 개인 일정 작성 관련된 API
 
@@ -23,6 +20,9 @@
 
 ## [TrackNotice](https://documenter.getpostman.com/view/30880642/2sA3kRKPqF)
 > 트랙(교육과정)공지사항 관련된 API
+
+## [Assesment](https://documenter.getpostman.com/view/30880642/2sA3kRK4MK)
+> 관리자전용 : 수강생 평가 관련된 API
 
 ## [Unlike](https://documenter.getpostman.com/view/36010388/2sA3kRKPqH)
 > 수강생 전용 : 팀내에 비호감 인원 선정 관련된 API
