@@ -1,8 +1,19 @@
 Getting started
 ===============
 
-This section is about installation and configuration of Opa. If you
-want to learn more about Opa first, please read the [online tutorial](https://github.com/MLstate/opalang/wiki/A-tour-of-Opa) or the [book](http://www.amazon.com/Opa-Up-Running-Henri-Binsztok/dp/1449328857).
+이 페이지에서는 SpaghettiCodingClub의 관리자가 어떻게 사용하는지에 대해서 알려드리겠습니다.
+
+### 관리자 회원가입
+
+관리자로 회원가입할 시에는 SpaghettiCodingClub에 이미 가입된 관리자에게 이메일 인증을 받아야 가입이 가능합니다.
+
+1. 가입하려는 본인의 개인정보를 작성한 후 가입시 이메일 인증을 해줄 관리자의 이메일을 ReccomendEmail(추천인 이메일)에 기입후 가입하기를 누릅니다.
+
+2. 가입하기를 누르면 현재 미승인된 관리자로 분류되어 가입되며 로그인시 승인이 필요합니다 라는 문구가 나오게됩니다.
+
+3. 이후 인증을 해줄 관리자 이메일에 가입승인메일이 오면 메일내에 가입승인버튼을 누른직후 바로 승인된 관리자로 분류되어 정상적으로 로그인 과 다른 기능을 사용할 수 있습니다. 
+
+### 
 
 * [Get started easily with Vagrant](https://github.com/MLstate/opalang/wiki/Opa-with-Vagrant)
 
