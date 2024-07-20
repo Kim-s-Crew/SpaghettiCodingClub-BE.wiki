@@ -7,6 +7,7 @@ SpaghettiCodingClub은 매니저(관리자)가 효율적으로 수강생들을 �
 ## Documentation
 
 * [[Getting started]]
+* [[How to use]]
 * [[Manual|A tour of SpaghettiCodingClub]]
 * [[Directory layout]]
 
