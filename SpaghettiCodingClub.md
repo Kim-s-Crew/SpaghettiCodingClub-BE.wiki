@@ -1,18 +1,11 @@
-A tour of Opa
+A tour of SpaghettiCodingClub
 =============
 
-Opa is a full-stack open source web development framework for JavaScript
-that lets you write *secure* and *scalable* web applications.
+SpaghettiCodingClub은 프론트 개발자 와 백엔드 개발자들의 각 부분을 담당하여 만든 어플리케이션 입니다.
 
-Opa generates standard Node.js/MongoDB applications, natively supports HTML5 and CSS
-and automates many aspects of modern web application programming: Ajax/Comet client-server
-communication, event-driven and non-blocking programming models.
-
-Opa enables to write full-stack applications:
-
-* _server_ (backend) programming (running on [Node.js](http://nodejs.org)),
+* _server_ (backend) programming (running on [Spring](https://spring.io/)),
 * _client_ (frontend) programming (compiled to JavaScript) and
-* _database_ programming (using [MongoDB](http://www.mongodb.org)).
+* _database_ programming (using [MysqlDB](https://www.mysql.com/)).
 
 Throughout the pages of this manual, we will introduce you to the many features of Opa.
 It will help if you have some knowledge of programming and web
