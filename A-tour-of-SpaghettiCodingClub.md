@@ -1,7 +1,7 @@
 A tour of SpaghettiCodingClub
 =============
 
-SpaghettiCodingClub은 프론트 개발자 와 백엔드 개발자들의 각 부분을 담당하여 만든 어플리케이션 입니다.
+SpaghettiCodingClub은 프론트, 백엔드 개발자들의 협업으로 만들어진 어플리케이션 입니다.
 
 * _server_ (backend) programming (running on [Spring](https://spring.io/)),
 * _client_ (frontend) programming (compiled to JavaScript) and
