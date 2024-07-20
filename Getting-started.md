@@ -1,7 +1,7 @@
 Getting started
 ===============
 
-이 페이지에서는 SpaghettiCodingClub의 관리자가 어떻게 사용하는지에 대해서 알려드리겠습니다.
+이 페이지에서는 SpaghettiCodingClub의 회원가입, 로그인 절차가 어떻게 이루어지는지 대해서 알려드리겠습니다.
 
 ### 관리자 회원가입
 
