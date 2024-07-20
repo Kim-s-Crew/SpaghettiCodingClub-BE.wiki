@@ -7,7 +7,7 @@ SpaghettiCodingClub은 매니저(관리자)가 효율적으로 수강생들을 �
 ## Documentation
 
 * [[Getting started]]
-* [[Manual|A tour of Opa]]
+* [[Manual|A tour of SpaghettiCodingClub]]
 * [[Directory layout]]
 
 ## References
