@@ -19,8 +19,3 @@ SpaghettiCodingClub은 매니저(관리자)가 효율적으로 수강생들을 �
 
 * [[Opa Apps]]
 
-## External Services
-
-* [[Amazon Image for Opa]]
-* [Opa on dotCloud](https://github.com/cedricss/opa-on-dotcloud)
-
