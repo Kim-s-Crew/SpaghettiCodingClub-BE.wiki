@@ -4,18 +4,14 @@ SpaghettiCodingClub은 매니저(관리자)가 효율적으로 수강생들을 �
 매니저 와 수강생 모두 효율적인 업무 향상을 위하여 만들게 되었습니다.
 
 
-## Documentation
+##  [[Getting started]]
 
-* [[Getting started]]
-* [[How to use]]
-* [[Manual|A tour of SpaghettiCodingClub]]
+##  [[How to use]]
 
-## References
+##  [[Manual|A tour of SpaghettiCodingClub]]
 
-* [[API]]
+##  [[API]]
 * [[Troubleshooting]]
 
-## Examples
-
-* [[Opa Apps]]
+## [[SpaghettiCodingClub Apps]]
 
