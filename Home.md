@@ -9,13 +9,10 @@ SpaghettiCodingClub은 매니저(관리자)가 효율적으로 수강생들을 �
 * [[Getting started]]
 * [[How to use]]
 * [[Manual|A tour of SpaghettiCodingClub]]
-* [[Directory layout]]
 
 ## References
 
 * [[API]]
-* [[Reference Card]]
-* [[Frequently Asked Questions]]
 * [[Troubleshooting]]
 
 ## Examples
