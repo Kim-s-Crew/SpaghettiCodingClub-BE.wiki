@@ -12,12 +12,12 @@ SpaghettiCodingClub은 프론트, 백엔드 개발자들의 협업으로 만들�
 ## ERD
 ![KimsCrew ERD](https://github.com/user-attachments/assets/17163178-212b-4dca-9f9b-97a382200acb)
 
-=============
+
 
 ## FrameWork
 ![KimsCrew 프레임](https://github.com/user-attachments/assets/a9083302-b921-4004-8567-b9ed839a1f17)
 
-=============
+
 
 ## 사용기술
 **Backend**
@@ -32,10 +32,10 @@ SpaghettiCodingClub은 프론트, 백엔드 개발자들의 협업으로 만들�
 - WebSocket
 - Shell
 
- **Database**
+**Database**
 - MySQL
 
- **Infra**
+**Infra**
 - AWS CodeDeploy
 - AWS Parameter Store
 - AWS Route53
@@ -47,10 +47,9 @@ SpaghettiCodingClub은 프론트, 백엔드 개발자들의 협업으로 만들�
 - AWS EC2
 - GitHub Actions
 
- **Frontend**
-- 
+**Frontend**
+- React
 
-=============
 
 ## 기능구조
 
